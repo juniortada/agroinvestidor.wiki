@@ -1,10 +1,12 @@
 alpha1 - Desenvolver a base do jogo com menus e arte inicial. A primeira atividade agrícola será a criação de frangos em barrações.
 - Criar um relógio/calendário com 4 velocidades para controlar o tempo dentro do jogo
-- criar um mapa isométrico.
+- criar um mapa ortogonal.
 - criar menu compra, venda, banco, configurações, salvar, sair, sobre
 - criar menu saldo dinheiro, emprestimos, cotação de commodities, cotação dolar. 
 - criar a construção de um barração de frangos.
-- criar dialog para acompanhar a evolução do crescimento dos frangos.
+- criar scene dentro propriedade.
+- criar scene dentro da casa.
+- criar scene para acompanhar a evolução do crescimento dos frangos.
 - criar a colheita/venda dos frangos
 
 
