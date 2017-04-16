@@ -8,7 +8,7 @@ alpha1 - Desenvolver a base do jogo com menus e arte inicial. A primeira ativida
 - criar scene dentro da casa.
 - criar scene para acompanhar a evolução do crescimento dos frangos.
 - criar a colheita/venda dos frangos.
-- criar classes: jogador, casa, propriedade, construcao, plantacao, item, implemento(item), banco, conta, clima, mercado. 
+- criar classes: jogador, propriedade, construcao, plantacao, item, implemento(item), banco, conta, clima, mercado. 
 
 
 alpha2 - Adicionar/substituir arte inicial por arte aprimorada. Remover bugs graves e definir novas atividades agrícolas que podem ser incorporadas.
